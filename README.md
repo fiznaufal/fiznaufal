@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Mohammad Hafiz Naufal — Creative Technology" width="100%" />
+  <img src="assets/profile-banner.png" alt="Mohammad Hafiz Naufal — Creative Technology" width="100%" />
 
   <p>
     <a href="https://www.naufaltech.com/"><img src="https://img.shields.io/badge/PORTFOLIO-NaufalTech-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
