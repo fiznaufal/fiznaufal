@@ -1,132 +1,150 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hi, Guys🙌, I'm Muhammad Hafiz Naufal! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-<p><em>Associate Technical Lead at <a href="https://www.oneorigin.us/">OneOrigin
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+<!--
+  GitHub Profile README
+  Repository: https://github.com/fiznaufal/fiznaufal
+  Replace social links and project metadata only after confirming the exact URLs.
+-->
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/misteranmol?label=Follow)](https://twitter.com/intent/follow?screen_name=misteranmol)
-[![Linkedin: anmol](https://img.shields.io/badge/-anmol-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anmol-p-singh/)](https://www.linkedin.com/in/anmol098/)
-![GitHub followers](https://img.shields.io/github/followers/anmol098?label=Follow&style=social)
-[![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/)
-![](https://visitor-badge.glitch.me/badge?page_id=anmol098.anmol098)
-![Waka Readme](https://github.com/anmol098/anmol098/workflows/Waka%20Readme/badge.svg)
+<div align="center">
 
-### 📫 Like to meet me?
+  <img src="assets/profile-banner.png" alt="Mohammad Hafiz Naufal — Creative Technology" width="100%" />
 
-Pick a slot if you'd like to meet me and chat about anything you are passionate about - but make sure to describe the agenda
+  <br />
 
-<a href="https://calendly.com/anmol098/30min" target="_blank"><img width="498" alt="meet_link" src="https://user-images.githubusercontent.com/15426564/144297439-f530f383-e73e-41e0-9914-a9b7d3f432e5.png"></a>
+  <a href="https://www.naufaltech.com">
+    <img src="https://img.shields.io/badge/Portfolio-naufaltech.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/fiznaufal">
+    <img src="https://img.shields.io/badge/GitHub-fiznaufal-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 
-👇 Hit in your console or terminal to connect with me.
+  <h1>Hi, I'm Mohammad Hafiz Naufal 👋</h1>
+  <h3>Informatics Engineering Student · Graphic Designer · UI/UX Designer · Web Developer</h3>
 
-```bash
-npx anmol
-```
-**👆 This command line tool can be found at [npx anmol](https://github.com/anmol098/npx_card)**
+  <p><em>Combining Creativity, Technology, and Innovation.</em></p>
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+  <p>
+    I enjoy turning ideas into meaningful digital experiences by combining
+    visual creativity, thoughtful design, and technology.
+  </p>
 
-```javascript
-const anmol = {
-    pronouns: "He" | "Him",
-    code: ["Javascript", "Python", "Java", "PHP"],
-    askMeAbout: ["web dev", "tech", "app dev", "photography"],
-    technologies: {
-        backEnd: {
-            js: ["Node", "Fastify", "Express"],
-        },
-        mobileApp: {
-            native: ["Android Development"]
-        },
-        devOps: ["AWS", "Docker🐳", "Route53", "Nginx"],
-        databases: ["mongo", "MySql", "sqlite"],
-        misc: ["Firebase", "Socket.IO", "selenium", "open-cv", "php", "SuiteApp"]
-    },
-    architecture: ["Serverless Architecture", "Progressive web applications", "Single page applications"],
-    currentFocus: "No Focus point at this time",
-    funFact: "There are two ways to write error-free programs; only the third one works"
-};
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+</div>
 
 ---
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C816%20hrs%2041%20mins-blue)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1194-blue)
+## 👨‍💻 About Me
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.1%20million%20lines%20of%20code-blue)
+- 🎓 Informatics Engineering student at **Universitas Muhammadiyah Cirebon**.
+- 🎨 Interested in **Graphic Design, UI/UX Design, and Digital Creative**.
+- 💻 Exploring **Web Development** and software engineering.
+- 🚀 Enjoy building digital products, experimenting with new tools, and learning through projects.
+- 🌐 Portfolio: **[naufaltech.com](https://www.naufaltech.com)**
 
-**🐱 My GitHub Data** 
+> I believe great digital products happen when creativity meets technology and solves real problems.
 
-> 📦 185.8 kB Used in GitHub's Storage 
- > 
-> 🏆 34 Contributions in the Year 2024
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 22 Public Repositories 
- > 
-> 🔑 23 Private Repositories 
- > 
-**I'm an Early 🐤** 
+## 🧰 Tech Stack & Creative Tools
 
-```text
-🌞 Morning                758 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
-🌆 Daytime                1768 commits        ██████████░░░░░░░░░░░░░░░   40.52 % 
-🌃 Evening                1285 commits        ███████░░░░░░░░░░░░░░░░░░   29.45 % 
-🌙 Night                  552 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.65 % 
-```
-📅 **I'm Most Productive on Sunday** 
+### Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,php,laravel,mysql,sqlite,git,github,vscode&perline=8" alt="Development tools and technologies" />
+</p>
 
-```text
-Monday                   548 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
-Tuesday                  603 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
-Wednesday                710 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
-Thursday                 580 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
-Friday                   456 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
-Saturday                 558 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
-Sunday                   908 commits         █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
-```
+### Design & Multimedia
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai&perline=8" alt="Figma, Photoshop, and Illustrator" />
+  <br />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/CorelDRAW-00A651?style=flat&logo=coreldraw&logoColor=white" alt="CorelDRAW" />
+  <img src="https://img.shields.io/badge/Filmora-00AEEF?style=flat&logo=wondershare&logoColor=white" alt="Filmora" />
+</p>
 
+<sub>Technology and tools are a living toolkit; this list highlights areas I work with and explore.</sub>
 
-📊 **This Week I Spent My Time On** 
+## 🚀 Featured Projects
 
-```text
-🕑︎ Time Zone: Asia/Dubai
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 Burniva</h3>
+      <p>
+        A capstone web project focused on student burnout monitoring and
+        early risk detection.
+      </p>
+      <p>
+        <a href="https://burniva-capstone.vercel.app/">
+          <img src="https://img.shields.io/badge/Visit_Project-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Burniva" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 NaufalTech</h3>
+      <p>
+        My personal website and portfolio — a place to introduce my work,
+        interests, and journey in creative technology.
+      </p>
+      <p>
+        <a href="https://www.naufaltech.com">
+          <img src="https://img.shields.io/badge/Visit_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit NaufalTech" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-💬 Programming Languages: 
-TypeScript               4 hrs 36 mins       █████████░░░░░░░░░░░░░░░░   34.09 % 
-Dart                     3 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   24.81 % 
-YAML                     1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
-JavaScript               1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-.env file                31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+## 📊 GitHub Analytics
 
-🔥 Editors: 
-WebStorm                 9 hrs 12 mins       █████████████████░░░░░░░░   68.10 % 
-Android Studio           4 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   31.90 % 
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=fiznaufal&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=tokyonight"
+    height="165"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=fiznaufal&layout=compact&hide_border=true&langs_count=8&theme=tokyonight"
+    height="165"
+    alt="Most used programming languages"
+  />
+</div>
 
-💻 Operating System: 
-Mac                      13 hrs 31 mins      █████████████████████████   100.00 % 
-```
+## 🏆 GitHub Achievements
 
-**I Mostly Code in JavaScript** 
+<div align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=fiznaufal&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
+    width="100%"
+    alt="GitHub profile trophies"
+  />
+</div>
 
-```text
-JavaScript               32 repos            ███████████░░░░░░░░░░░░░░   45.07 % 
-CSS                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-Dart                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
-TypeScript               5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
-Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-```
+## 🐍 Contribution Graph
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fiznaufal/fiznaufal/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fiznaufal/fiznaufal/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/fiznaufal/fiznaufal/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
+## 🤝 Connect With Me
 
+<div align="center">
+  <a href="https://www.naufaltech.com">
+    <img src="https://img.shields.io/badge/Website-naufaltech.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <!-- Replace the placeholders below with your verified profile URLs. -->
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://github.com/fiznaufal">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
 
- Last Updated on 24/06/2024 00:27:18 UTC
-<!--END_SECTION:waka-->
+---
 
-**These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
-
-NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
+<div align="center">
+  <sub>Thanks for visiting my profile! Let's create something meaningful together. ✨</sub>
+</div>
